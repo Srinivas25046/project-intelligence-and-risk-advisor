@@ -1,14 +1,60 @@
+# Python virtual environments
 venv/
+.venv/
+env/
+ENV/
+
+# Python bytecode, caches and test artifacts
 __pycache__/
 *.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Build and packaging artifacts
+build/
+dist/
+*.egg-info/
+
+# API keys and local environment configuration
 .env
+.env.*
+!.env.example
+!.env.sample
+.streamlit/secrets.toml
+
+# Local vector database and SQLite files
 chroma_db/
 *.sqlite3
-.vscode/
-.DS_Store
+*.sqlite3-wal
+*.sqlite3-shm
+
+# Local source documents; retain directory placeholder if present
 data/raw/*
 !data/raw/.gitkeep
-output/insights/*
-!output/insights/.gitkeep
-output/ingestion_manifest.json
-output/last_batch.json
+
+# Generated project insights, manifests, health history and reports
+/output/*
+!/output/.gitkeep
+!/output/insights/
+/output/insights/*
+!/output/insights/.gitkeep
+
+# Editor and IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
+~$*
